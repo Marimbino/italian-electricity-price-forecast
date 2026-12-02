@@ -2,7 +2,7 @@
 
 Day-ahead forecast of the PUN (Prezzo Unico Nazionale), the Italian wholesale electricity price, using econometric time series models in R.
 
-This was a group project by Riccardo Ravelli, Andrea Rossini, Alessio Scrazzolo and Mattia Zanin. The full report is in [`report/Electricity_Price_Forecasting.pdf`](report/Electricity_Price_Forecasting.pdf).
+This was a group project by Riccardo Ravelli, Andrea Rossini, Alessio Scrazzolo and Mattia Zanin. The full report is in [`report/Electricity_Price_Forecasting.pdf`](report/Electricity_Price_Forecasting.pdf) and the slides we used for the presentation are in [`report/Electricity_Price_Forecasting_Presentation.pdf`](report/Electricity_Price_Forecasting_Presentation.pdf).
 
 ## The project
 
