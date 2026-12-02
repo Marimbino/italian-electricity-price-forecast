@@ -59,9 +59,9 @@ PUN-forecast/
 │   ├── 03_weekly_submissions.R
 │   ├── 04_final_models.R
 │   └── 05_varx.R
-├── figures/                  plots saved by the scripts
 └── report/
-    └── Electricity_Price_Forecasting.pdf
+    ├── Electricity_Price_Forecasting.pdf
+    └── Electricity_Price_Forecasting_Presentation.pdf
 ```
 
 - `01_build_dataset.R` reads the raw files, aggregates the hourly weather and load data to daily values and builds `data/PUN_eua.csv`.
@@ -69,17 +69,6 @@ PUN-forecast/
 - `03_weekly_submissions.R` contains the forecasts we submitted week by week, each one with the data available at that moment. We wrote this file again after the course, because we deleted the original scripts by mistake and in the meantime we understood the electricity market better. So the numbers can be different from what we actually submitted.
 - `04_final_models.R` re-estimates all the models of the report on the same test window, so the metrics can be compared. It also runs the Diebold-Mariano tests and makes the metrics plot. These are the numbers in the table above.
 - `05_varx.R` has the VAR and VARX analysis on the log-returns of PUN, TTF and EUA (lag selection, Granger causality, impulse responses, variance decomposition). This is where the idea of the second TTF lag in M7 comes from.
-
-## How to run
-
-Open `PUN-forecast.Rproj` in RStudio (or set the working directory to the main folder of the repository), because all the paths start from there. The packages you need are:
-
-```r
-install.packages(c("tidyverse", "tsibble", "feasts", "readxl", "forecast",
-                   "rugarch", "scoringRules", "MTS", "vars", "tseries", "lmtest"))
-```
-
-`data/PUN_eua.csv` is already in the repository, so you can run scripts 02 to 05 directly without running `01_build_dataset.R`. The rolling-window loops re-estimate the model 211 times, so the GARCH models in particular take a few minutes.
 
 ## References
 
